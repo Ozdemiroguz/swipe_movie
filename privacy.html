@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - SwipeMovie</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .page-container {
+            min-height: 100vh;
+            padding: 60px 20px;
+            position: relative;
+            z-index: 1;
+        }
+        .page-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            color: var(--text-secondary);
+            text-decoration: none;
+            margin-bottom: 40px;
+            font-size: 0.95rem;
+            transition: color 0.3s ease;
+        }
+        .back-link:hover {
+            color: var(--text-primary);
+        }
+        .page-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            margin-bottom: 16px;
+            background: linear-gradient(135deg, #ffffff, #cccccc);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .page-subtitle {
+            color: var(--text-muted);
+            margin-bottom: 48px;
+        }
+        .section {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .section h2 {
+            font-size: 1.3rem;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+        .section p, .section li {
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+        .section ul {
+            margin: 16px 0;
+            padding-left: 24px;
+        }
+        .section li {
+            margin: 8px 0;
+        }
+        .highlight-box {
+            background: rgba(229, 9, 20, 0.1);
+            border-left: 3px solid var(--accent-primary);
+            padding: 16px 20px;
+            border-radius: 0 8px 8px 0;
+            margin: 16px 0;
+        }
+        .highlight-box p {
+            color: var(--text-primary);
+        }
+    </style>
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-card card-1"></div>
+        <div class="floating-card card-3"></div>
+    </div>
+
+    <div class="page-container">
+        <div class="page-content">
+            <a href="index.html" class="back-link">
+                <span>&larr;</span> Back to Home
+            </a>
+
+            <h1 class="page-title">Privacy Policy</h1>
+            <p class="page-subtitle">Last updated: December 2024</p>
+
+            <div class="section">
+                <h2>Overview</h2>
+                <p>SwipeMovie is committed to protecting your privacy. This policy explains how we handle your data when you use our app.</p>
+                <div class="highlight-box">
+                    <p><strong>TL;DR:</strong> We collect minimal data, don't sell your information, and give you full control over your data.</p>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Data We Collect</h2>
+                <ul>
+                    <li><strong>Movie Preferences:</strong> Your swipe history to improve recommendations</li>
+                    <li><strong>Watchlist:</strong> Movies you save for later viewing</li>
+                    <li><strong>App Usage:</strong> Anonymous analytics to improve the app</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>How We Use Your Data</h2>
+                <ul>
+                    <li>Personalize your movie recommendations</li>
+                    <li>Sync your watchlist across devices</li>
+                    <li>Improve app performance and features</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Data Storage</h2>
+                <p>Your data is stored securely on your device and optionally synced to cloud services if you choose to create an account. We use industry-standard encryption to protect your information.</p>
+            </div>
+
+            <div class="section">
+                <h2>Third-Party Services</h2>
+                <p>We use TMDB (The Movie Database) API for movie information. Please refer to their privacy policy for details on how they handle data.</p>
+            </div>
+
+            <div class="section">
+                <h2>Your Rights</h2>
+                <ul>
+                    <li>Delete your data at any time</li>
+                    <li>Export your watchlist</li>
+                    <li>Opt-out of analytics</li>
+                    <li>Request a copy of your data</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Contact Us</h2>
+                <p>If you have any questions about this privacy policy, please contact us at <a href="mailto:privacy@swipemovie.app" style="color: var(--accent-secondary);">privacy@swipemovie.app</a></p>
+            </div>
+
+            <div class="footer-links" style="margin-top: 48px;">
+                <a href="index.html">Home</a>
+                <span class="divider">|</span>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

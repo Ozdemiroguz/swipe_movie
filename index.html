@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwipeMovie - Discover Your Next Favorite Film</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation">
+        <div class="floating-card card-1"></div>
+        <div class="floating-card card-2"></div>
+        <div class="floating-card card-3"></div>
+        <div class="floating-card card-4"></div>
+        <div class="floating-card card-5"></div>
+    </div>
+
+    <main class="container">
+        <div class="content">
+            <!-- Logo/Brand -->
+            <div class="brand">
+                <div class="logo-icon">
+                    <span class="swipe-icon">👆</span>
+                    <span class="film-icon">🎬</span>
+                </div>
+                <h1 class="logo-text">Swipe<span class="highlight">Movie</span></h1>
+            </div>
+
+            <!-- Tagline -->
+            <p class="tagline">Swipe right to discover your next favorite film</p>
+
+            <!-- Coming Soon Badge -->
+            <div class="coming-soon-badge">
+                <span class="pulse-dot"></span>
+                <span>Coming Soon</span>
+            </div>
+
+            <!-- Description -->
+            <p class="description">
+                Tired of endless scrolling? SwipeMovie brings the fun of swiping to movie discovery.
+                Like it? Swipe right. Not interested? Swipe left. Build your watchlist effortlessly.
+            </p>
+
+            <!-- Features Preview -->
+            <div class="features">
+                <div class="feature">
+                    <span class="feature-icon">🎯</span>
+                    <span>Personalized Picks</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">📱</span>
+                    <span>Swipe to Decide</span>
+                </div>
+                <div class="feature">
+                    <span class="feature-icon">🎲</span>
+                    <span>Random Discovery</span>
+                </div>
+            </div>
+
+            <!-- Notify Form -->
+            <div class="notify-section">
+                <p class="notify-text">Be the first to know when we launch</p>
+                <form class="notify-form" id="notifyForm">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit">Notify Me</button>
+                </form>
+            </div>
+
+            <!-- Social/Links -->
+            <div class="footer-links">
+                <a href="privacy.html">Privacy Policy</a>
+                <span class="divider">|</span>
+                <a href="support.html">Support</a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Swipe Animation Demo -->
+    <div class="swipe-demo">
+        <div class="demo-card" id="demoCard">
+            <div class="demo-poster"></div>
+            <div class="demo-info">
+                <div class="demo-title"></div>
+                <div class="demo-rating"></div>
+            </div>
+        </div>
+        <div class="swipe-hint">
+            <span class="hint-left">👎</span>
+            <span class="hint-right">❤️</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
