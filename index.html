@@ -3,95 +3,496 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SwipeMovie - Discover Your Next Favorite Film</title>
+    <title>SwipeCine - Discover Movies & TV Shows with a Swipe</title>
+    <meta name="description" content="SwipeCine is the ultimate movie and TV show discovery app. Swipe to discover, build your watchlist, watch trailers, and connect with fellow movie lovers.">
+    <meta name="keywords" content="movie app, tv show discovery, swipe movies, watchlist, movie recommendations, trailers">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="SwipeCine - Discover Movies & TV Shows with a Swipe">
+    <meta property="og:description" content="Swipe to discover your next favorite movie or TV show. Build watchlists, watch trailers, and connect with friends.">
+    <meta property="og:image" content="assets/images/logo.png">
+    <meta property="og:type" content="website">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SwipeCine - Discover Movies & TV Shows">
+    <meta name="twitter:description" content="Swipe to discover your next favorite movie or TV show.">
+
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
     <link rel="stylesheet" href="styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 </head>
 <body>
-    <div class="background-animation">
-        <div class="floating-card card-1"></div>
-        <div class="floating-card card-2"></div>
-        <div class="floating-card card-3"></div>
-        <div class="floating-card card-4"></div>
-        <div class="floating-card card-5"></div>
-    </div>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <img src="assets/images/logo.png" alt="SwipeCine Logo" class="nav-logo">
+                <span class="nav-logo-text">Swipe<span class="text-accent">Cine</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#features" class="nav-link">Features</a></li>
+                <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+                <li><a href="#discover" class="nav-link">Discover</a></li>
+                <li><a href="#download" class="nav-link">Download</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
 
-    <main class="container">
-        <div class="content">
-            <!-- Logo/Brand -->
-            <div class="brand">
-                <div class="logo-icon">
-                    <span class="swipe-icon">👆</span>
-                    <span class="film-icon">🎬</span>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg-effects">
+            <div class="hero-glow glow-1"></div>
+            <div class="hero-glow glow-2"></div>
+        </div>
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-badge">Now Available on the App Store</span>
+                <h1 class="hero-title">
+                    Discover Movies<br>
+                    <span class="gradient-text">With a Swipe</span>
+                </h1>
+                <p class="hero-subtitle">
+                    Tired of endless scrolling? SwipeCine brings the fun of swiping to movie and TV show discovery.
+                    Swipe right to save, left to skip, up to organize, and down to mark as watched.
+                </p>
+                <div class="hero-actions">
+                    <a href="https://apps.apple.com/app/id6756326957" target="_blank" class="store-btn app-store">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor">
+                            <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                        </svg>
+                        <div class="store-btn-text">
+                            <span class="store-btn-small">Download on the</span>
+                            <span class="store-btn-big">App Store</span>
+                        </div>
+                    </a>
                 </div>
-                <h1 class="logo-text">Swipe<span class="highlight">Movie</span></h1>
-            </div>
-
-            <!-- Tagline -->
-            <p class="tagline">Swipe right to discover your next favorite film</p>
-
-            <!-- Coming Soon Badge -->
-            <div class="coming-soon-badge">
-                <span class="pulse-dot"></span>
-                <span>Coming Soon</span>
-            </div>
-
-            <!-- Description -->
-            <p class="description">
-                Tired of endless scrolling? SwipeMovie brings the fun of swiping to movie discovery.
-                Like it? Swipe right. Not interested? Swipe left. Build your watchlist effortlessly.
-            </p>
-
-            <!-- Features Preview -->
-            <div class="features">
-                <div class="feature">
-                    <span class="feature-icon">🎯</span>
-                    <span>Personalized Picks</span>
-                </div>
-                <div class="feature">
-                    <span class="feature-icon">📱</span>
-                    <span>Swipe to Decide</span>
-                </div>
-                <div class="feature">
-                    <span class="feature-icon">🎲</span>
-                    <span>Random Discovery</span>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <span class="stat-number">4</span>
+                        <span class="stat-label">Swipe Directions</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">11</span>
+                        <span class="stat-label">Mood Filters</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Free</span>
+                    </div>
                 </div>
             </div>
-
-            <!-- Notify Form -->
-            <div class="notify-section">
-                <p class="notify-text">Be the first to know when we launch</p>
-                <form class="notify-form" id="notifyForm">
-                    <input type="email" placeholder="Enter your email" required>
-                    <button type="submit">Notify Me</button>
-                </form>
-            </div>
-
-            <!-- Social/Links -->
-            <div class="footer-links">
-                <a href="privacy.html">Privacy Policy</a>
-                <span class="divider">|</span>
-                <a href="support.html">Support</a>
+            <div class="hero-visual">
+                <div class="phone-mockup">
+                    <div class="phone-screen">
+                        <div class="swipe-card-stack">
+                            <div class="swipe-card card-back-2"></div>
+                            <div class="swipe-card card-back-1"></div>
+                            <div class="swipe-card card-front" id="heroCard">
+                                <div class="card-poster"></div>
+                                <div class="card-info">
+                                    <div class="card-title-bar"></div>
+                                    <div class="card-rating-bar"></div>
+                                    <div class="card-genre-bar"></div>
+                                </div>
+                                <div class="card-action card-like">
+                                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                                    </svg>
+                                </div>
+                                <div class="card-action card-nope">
+                                    <svg viewBox="0 0 24 24" width="32" height="32" fill="none" stroke="currentColor" stroke-width="2.5">
+                                        <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                                    </svg>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
-    </main>
+    </section>
 
-    <!-- Swipe Animation Demo -->
-    <div class="swipe-demo">
-        <div class="demo-card" id="demoCard">
-            <div class="demo-poster"></div>
-            <div class="demo-info">
-                <div class="demo-title"></div>
-                <div class="demo-rating"></div>
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">Features</span>
+                <h2 class="section-title">Everything You Need to<br><span class="gradient-text">Discover Entertainment</span></h2>
+                <p class="section-subtitle">SwipeCine packs powerful discovery tools into a beautiful, intuitive experience.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 3a2.828 2.828 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5L17 3z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Swipe Discovery</h3>
+                    <p>Four intuitive swipe directions: right to save, left to skip, up to add to a custom list, and down to mark as watched.</p>
+                </div>
+
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>For You Feed</h3>
+                    <p>A TikTok-style vertical trailer feed personalized to your taste. Auto-playing trailers so you can discover content effortlessly.</p>
+                </div>
+
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Smart Search</h3>
+                    <p>Search movies, TV shows, and people. Get daily recommendations and browse curated collections tailored for you.</p>
+                </div>
+
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Mood Discovery</h3>
+                    <p>Pick your mood and let SwipeCine do the rest. 11 mood categories from Romantic Night to Action-packed adventures.</p>
+                </div>
+
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Social Features</h3>
+                    <p>Follow friends, discover their public lists, share recommendations, and see what fellow movie lovers are watching.</p>
+                </div>
+
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon-wrap">
+                        <div class="feature-icon">
+                            <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/>
+                            </svg>
+                        </div>
+                    </div>
+                    <h3>Custom Lists</h3>
+                    <p>Create unlimited personal lists with custom covers. Organize your movies and shows your way — public or private.</p>
+                </div>
             </div>
         </div>
-        <div class="swipe-hint">
-            <span class="hint-left">👎</span>
-            <span class="hint-right">❤️</span>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">How It Works</span>
+                <h2 class="section-title">Swipe Your Way to<br><span class="gradient-text">Your Next Favorite</span></h2>
+                <p class="section-subtitle">Four simple gestures, endless possibilities.</p>
+            </div>
+
+            <div class="steps-grid">
+                <div class="step-card" data-animate>
+                    <div class="step-number">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <polyline points="9 18 15 12 9 6"/>
+                        </svg>
+                    </div>
+                    <div class="step-direction">Swipe Right</div>
+                    <h3>Save to Watchlist</h3>
+                    <p>Found something interesting? Swipe right to add it to your watchlist instantly.</p>
+                </div>
+
+                <div class="step-card" data-animate>
+                    <div class="step-number">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                    </div>
+                    <div class="step-direction">Swipe Left</div>
+                    <h3>Skip It</h3>
+                    <p>Not your taste? Swipe left to skip and move on to the next recommendation.</p>
+                </div>
+
+                <div class="step-card" data-animate>
+                    <div class="step-number">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <polyline points="18 15 12 9 6 15"/>
+                        </svg>
+                    </div>
+                    <div class="step-direction">Swipe Up</div>
+                    <h3>Add to Custom List</h3>
+                    <p>Organize by swiping up to add the movie or show to any of your custom lists.</p>
+                </div>
+
+                <div class="step-card" data-animate>
+                    <div class="step-number">
+                        <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5">
+                            <polyline points="6 9 12 15 18 9"/>
+                        </svg>
+                    </div>
+                    <div class="step-direction">Swipe Down</div>
+                    <h3>Mark as Watched</h3>
+                    <p>Already seen it? Swipe down to mark it as watched and track your viewing history.</p>
+                </div>
+            </div>
         </div>
-    </div>
+    </section>
+
+    <!-- Discover Section -->
+    <section class="discover-section" id="discover">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">Discover</span>
+                <h2 class="section-title">Find Content That<br><span class="gradient-text">Matches Your Mood</span></h2>
+                <p class="section-subtitle">Choose how you feel and let SwipeCine curate the perfect selection.</p>
+            </div>
+
+            <div class="mood-grid" data-animate>
+                <div class="mood-pill"><span class="mood-emoji">&#10084;&#65039;</span> Romantic Night</div>
+                <div class="mood-pill"><span class="mood-emoji">&#128514;</span> Laugh Out Loud</div>
+                <div class="mood-pill"><span class="mood-emoji">&#128123;</span> Horror Night</div>
+                <div class="mood-pill"><span class="mood-emoji">&#128170;</span> Get Motivated</div>
+                <div class="mood-pill"><span class="mood-emoji">&#127881;</span> Watch with Friends</div>
+                <div class="mood-pill"><span class="mood-emoji">&#127917;</span> Drama Time</div>
+                <div class="mood-pill"><span class="mood-emoji">&#129504;</span> Make Me Think</div>
+                <div class="mood-pill"><span class="mood-emoji">&#9749;</span> Relaxing Evening</div>
+                <div class="mood-pill"><span class="mood-emoji">&#128557;</span> Feel the Emotions</div>
+                <div class="mood-pill"><span class="mood-emoji">&#128165;</span> Action Packed</div>
+                <div class="mood-pill"><span class="mood-emoji">&#127775;</span> Family Night</div>
+            </div>
+
+            <div class="discover-features" data-animate>
+                <div class="discover-card">
+                    <div class="discover-card-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <polygon points="5 3 19 12 5 21 5 3"/>
+                        </svg>
+                    </div>
+                    <h4>Trailer Feed</h4>
+                    <p>Watch auto-playing trailers in a vertical, TikTok-style feed. Discover content through trailers, not just posters.</p>
+                </div>
+                <div class="discover-card">
+                    <div class="discover-card-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/>
+                        </svg>
+                    </div>
+                    <h4>Smart Filters</h4>
+                    <p>Filter by genre, release year, and rating. Customize your discovery feed to show exactly what you're looking for.</p>
+                </div>
+                <div class="discover-card">
+                    <div class="discover-card-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+                        </svg>
+                    </div>
+                    <h4>Detail Pages</h4>
+                    <p>Dive deep into any movie or show with cast info, seasons, trailers, reviews, and similar recommendations.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Section -->
+    <section class="social-section">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">Connect</span>
+                <h2 class="section-title">Share the<br><span class="gradient-text">Movie Experience</span></h2>
+                <p class="section-subtitle">Movies are better with friends. Connect, share, and discover together.</p>
+            </div>
+
+            <div class="social-features-grid" data-animate>
+                <div class="social-feature">
+                    <div class="social-icon-wrap">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                            <circle cx="8.5" cy="7" r="4"/>
+                            <line x1="20" y1="8" x2="20" y2="14"/>
+                            <line x1="23" y1="11" x2="17" y2="11"/>
+                        </svg>
+                    </div>
+                    <span>Follow Friends</span>
+                </div>
+                <div class="social-feature">
+                    <div class="social-icon-wrap">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="12" y1="8" x2="12" y2="16"/><line x1="8" y1="12" x2="16" y2="12"/>
+                        </svg>
+                    </div>
+                    <span>Share Lists</span>
+                </div>
+                <div class="social-feature">
+                    <div class="social-icon-wrap">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+                        </svg>
+                    </div>
+                    <span>Discover Users</span>
+                </div>
+                <div class="social-feature">
+                    <div class="social-icon-wrap">
+                        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+                        </svg>
+                    </div>
+                    <span>Public Profiles</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- More Features Section -->
+    <section class="more-features">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <span class="section-badge">And More</span>
+                <h2 class="section-title">Packed with<br><span class="gradient-text">Thoughtful Details</span></h2>
+            </div>
+
+            <div class="extras-grid" data-animate>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+                        </svg>
+                    </span>
+                    <span>Dark & Light Theme</span>
+                </div>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/>
+                        </svg>
+                    </span>
+                    <span>English & Turkish</span>
+                </div>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+                        </svg>
+                    </span>
+                    <span>Push Notifications</span>
+                </div>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                        </svg>
+                    </span>
+                    <span>Privacy Focused</span>
+                </div>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/>
+                        </svg>
+                    </span>
+                    <span>iPad Support</span>
+                </div>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+                        </svg>
+                    </span>
+                    <span>User Reviews</span>
+                </div>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <polyline points="1 4 1 10 7 10"/><path d="M3.51 15a9 9 0 1 0 2.13-9.36L1 10"/>
+                        </svg>
+                    </span>
+                    <span>Undo Swipe</span>
+                </div>
+                <div class="extra-item">
+                    <span class="extra-icon">
+                        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                    </span>
+                    <span>Watch Stats</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download-section" id="download">
+        <div class="container">
+            <div class="download-content" data-animate>
+                <h2 class="section-title">Ready to Start<br><span class="gradient-text">Swiping?</span></h2>
+                <p class="section-subtitle">Download SwipeCine for free and discover your next favorite movie or TV show today.</p>
+                <a href="https://apps.apple.com/app/id6756326957" target="_blank" class="store-btn app-store store-btn-lg">
+                    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor">
+                        <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/>
+                    </svg>
+                    <div class="store-btn-text">
+                        <span class="store-btn-small">Download on the</span>
+                        <span class="store-btn-big">App Store</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="SwipeCine Logo" class="footer-logo-img">
+                    <p class="footer-tagline">Discover movies and TV shows with a swipe</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-column">
+                        <h4>App</h4>
+                        <a href="#features">Features</a>
+                        <a href="#how-it-works">How It Works</a>
+                        <a href="#download">Download</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="support.html">Support</a>
+                        <a href="delete-account.html">Delete Account</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> SwipeCine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 
     <script src="script.js"></script>
 </body>

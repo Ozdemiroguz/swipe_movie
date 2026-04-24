@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delete Account - SwipeCine</title>
+    <meta name="description" content="Request account deletion for SwipeCine">
+    <link rel="icon" type="image/png" href="assets/images/logo.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar scrolled" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <img src="assets/images/logo.png" alt="SwipeCine Logo" class="nav-logo">
+                <span class="nav-logo-text">Swipe<span class="text-accent">Cine</span></span>
+            </a>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="index.html#features" class="nav-link">Features</a></li>
+                <li><a href="index.html#download" class="nav-link">Download</a></li>
+                <li><a href="privacy.html" class="nav-link">Privacy</a></li>
+                <li><a href="support.html" class="nav-link">Support</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Hero -->
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-badge">Account</span>
+            <h1 class="section-title">Delete <span class="gradient-text">Account</span></h1>
+            <p class="section-subtitle">We're sorry to see you go. Submit a deletion request below.</p>
+        </div>
+    </section>
+
+    <!-- Delete Account Content -->
+    <section class="page-content-section">
+        <div class="content-wrapper">
+            <div class="privacy-section">
+                <h2>What Happens When You Delete Your Account</h2>
+                <p>When you request account deletion, the following data will be permanently removed:</p>
+                <ul>
+                    <li>Your profile information (name, email, avatar)</li>
+                    <li>All watchlists and custom lists</li>
+                    <li>Watch history and swipe preferences</li>
+                    <li>Social connections (followers, following)</li>
+                    <li>All notification data</li>
+                </ul>
+                <div class="highlight-box">
+                    <p><strong>Important:</strong> This action is irreversible. Once your account is deleted, your data cannot be recovered. You can also delete your account directly from the app: Profile > Settings > Delete Account.</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <h2 style="font-size: 1.4rem; margin-bottom: 8px;">Request Account Deletion</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 28px;">Please provide the email address associated with your SwipeCine account.</p>
+
+                <form class="delete-form contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <label for="deleteEmail">Account Email</label>
+                        <input type="email" id="deleteEmail" name="email" required placeholder="Enter your account email">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="deleteReason">Reason for Leaving (Optional)</label>
+                        <textarea id="deleteReason" name="reason" placeholder="Let us know why you're leaving so we can improve..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-danger" style="border: none; font-family: inherit; cursor: pointer;">Submit Deletion Request</button>
+                </form>
+
+                <div class="contact-direct">
+                    <p>Or send a deletion request directly to:</p>
+                    <p><a href="mailto:7oughapps1@gmail.com?subject=Account%20Deletion%20Request%20-%20SwipeCine">7oughapps1@gmail.com</a></p>
+                </div>
+            </div>
+
+            <div class="page-footer-links">
+                <a href="index.html">Home</a>
+                <span class="divider">|</span>
+                <a href="support.html">Support</a>
+                <span class="divider">|</span>
+                <a href="privacy.html">Privacy Policy</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <img src="assets/images/logo.png" alt="SwipeCine Logo" class="footer-logo-img">
+                    <p class="footer-tagline">Discover movies and TV shows with a swipe</p>
+                </div>
+                <div class="footer-links-grid">
+                    <div class="footer-column">
+                        <h4>App</h4>
+                        <a href="index.html#features">Features</a>
+                        <a href="index.html#download">Download</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Legal</h4>
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="support.html">Support</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; <span id="currentYear"></span> SwipeCine. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

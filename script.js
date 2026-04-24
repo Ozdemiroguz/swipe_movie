@@ -1,75 +1,107 @@
-// SwipeMovie - Coming Soon Page Scripts
+// SwipeCine - Marketing Landing Page Scripts
 
 document.addEventListener('DOMContentLoaded', () => {
-    // Notify Form Handler
-    const notifyForm = document.getElementById('notifyForm');
+    // Navbar scroll effect
+    const navbar = document.getElementById('navbar');
+    if (navbar) {
+        window.addEventListener('scroll', () => {
+            navbar.classList.toggle('scrolled', window.scrollY > 50);
+        });
+    }
 
-    if (notifyForm) {
-        notifyForm.addEventListener('submit', (e) => {
-            e.preventDefault();
+    // Mobile menu toggle
+    const menuToggle = document.getElementById('menuToggle');
+    const navMenu = document.getElementById('navMenu');
 
-            const input = notifyForm.querySelector('input');
-            const button = notifyForm.querySelector('button');
-            const email = input.value;
+    if (menuToggle && navMenu) {
+        menuToggle.addEventListener('click', () => {
+            menuToggle.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
 
-            // Simple validation
-            if (email && email.includes('@')) {
-                // Success state
-                notifyForm.classList.add('success');
-                button.textContent = 'Subscribed!';
-                input.value = '';
-                input.placeholder = 'Thank you!';
-                input.disabled = true;
-                button.disabled = true;
+        // Close menu on link click
+        navMenu.querySelectorAll('.nav-link').forEach(link => {
+            link.addEventListener('click', () => {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
 
-                // Store in localStorage (for demo)
-                const subscribers = JSON.parse(localStorage.getItem('swipemovie_subscribers') || '[]');
-                subscribers.push({ email, date: new Date().toISOString() });
-                localStorage.setItem('swipemovie_subscribers', JSON.stringify(subscribers));
-
-                // Reset after 3 seconds
-                setTimeout(() => {
-                    notifyForm.classList.remove('success');
-                    button.textContent = 'Notify Me';
-                    input.placeholder = 'Enter your email';
-                    input.disabled = false;
-                    button.disabled = false;
-                }, 3000);
+        // Close menu on outside click
+        document.addEventListener('click', (e) => {
+            if (!menuToggle.contains(e.target) && !navMenu.contains(e.target)) {
+                menuToggle.classList.remove('active');
+                navMenu.classList.remove('active');
             }
         });
     }
 
-    // Floating cards random rotation
-    const floatingCards = document.querySelectorAll('.floating-card');
-    floatingCards.forEach((card, index) => {
-        const rotation = (Math.random() - 0.5) * 30;
-        card.style.setProperty('--rotation', `${rotation}deg`);
-    });
+    // Scroll animations with Intersection Observer
+    const animatedElements = document.querySelectorAll('[data-animate]');
+    if (animatedElements.length > 0) {
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, {
+            threshold: 0.1,
+            rootMargin: '0px 0px -40px 0px'
+        });
 
-    // Parallax effect on mouse move
-    document.addEventListener('mousemove', (e) => {
-        const { clientX, clientY } = e;
-        const centerX = window.innerWidth / 2;
-        const centerY = window.innerHeight / 2;
+        animatedElements.forEach(el => observer.observe(el));
+    }
 
-        const moveX = (clientX - centerX) / 50;
-        const moveY = (clientY - centerY) / 50;
-
-        floatingCards.forEach((card, index) => {
-            const speed = (index + 1) * 0.5;
-            card.style.transform = `translate(${moveX * speed}px, ${moveY * speed}px) rotate(${card.style.getPropertyValue('--rotation')})`;
+    // FAQ Accordion
+    document.querySelectorAll('.faq-item').forEach(item => {
+        item.addEventListener('click', () => {
+            const wasActive = item.classList.contains('active');
+            // Close all other items
+            document.querySelectorAll('.faq-item.active').forEach(activeItem => {
+                activeItem.classList.remove('active');
+            });
+            // Toggle current
+            if (!wasActive) {
+                item.classList.add('active');
+            }
         });
     });
 
-    // Add subtle gradient follow on content
-    const content = document.querySelector('.content');
-    if (content) {
-        document.addEventListener('mousemove', (e) => {
-            const rect = content.getBoundingClientRect();
-            const x = e.clientX - rect.left;
-            const y = e.clientY - rect.top;
+    // Contact form handling
+    const contactForm = document.querySelector('.contact-form');
+    if (contactForm) {
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
 
-            content.style.background = `radial-gradient(circle at ${x}px ${y}px, rgba(229, 9, 20, 0.03), transparent 50%)`;
+            const name = contactForm.querySelector('#name')?.value || '';
+            const email = contactForm.querySelector('#email')?.value || '';
+            const subject = contactForm.querySelector('#subject')?.value || '';
+            const message = contactForm.querySelector('#message')?.value || '';
+
+            const mailtoLink = `mailto:7oughapps1@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\n${message}`)}`;
+            window.location.href = mailtoLink;
         });
+    }
+
+    // Delete account form handling
+    const deleteForm = document.querySelector('.delete-form');
+    if (deleteForm) {
+        deleteForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+
+            const email = deleteForm.querySelector('#deleteEmail')?.value || '';
+            const reason = deleteForm.querySelector('#deleteReason')?.value || '';
+
+            const mailtoLink = `mailto:7oughapps1@gmail.com?subject=${encodeURIComponent('Account Deletion Request - SwipeCine')}&body=${encodeURIComponent(`Account Deletion Request\n\nEmail: ${email}\nReason: ${reason}\n\nPlease delete my account and all associated data.`)}`;
+            window.location.href = mailtoLink;
+        });
+    }
+
+    // Current year
+    const yearEl = document.getElementById('currentYear');
+    if (yearEl) {
+        yearEl.textContent = new Date().getFullYear();
     }
 });
